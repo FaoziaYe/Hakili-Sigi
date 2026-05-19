@@ -7,8 +7,8 @@ app = Flask(__name__)
 app.config['SECRET_KEY'] = 'REDACTED_SECRET_KEY'
 
 # YouTube API settings
-YOUTUBE_API_KEY    = 'REDACTED_YOUTUBE_KEY'
-YOUTUBE_CHANNEL_ID = 'UCG1MkWWaRB2ub757kEToU2g'
+YOUTUBE_API_KEY    = 'KEY'
+YOUTUBE_CHANNEL_ID = 'ID'
 YOUTUBE_MAX_RESULTS = 6
 #Path to the SQLite database file
 DATABASE = 'contact.db'
