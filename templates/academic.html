@@ -1,0 +1,135 @@
+{% extends 'base.html' %}
+{% block title %}Academic Teaching{% endblock %}
+
+{% block content %}
+
+<!-- Page Hero-->
+<section class="page-hero">
+  <div class="page-hero-overlay" aria-hidden="true"></div>
+  <div class="page-hero-content">
+    <span class="hero-tag">Teaching &amp; Pedagogy</span>
+    <h1 class="page-hero-title">Academic<br>Teaching</h1>
+  </div>
+</section>
+
+<!-- Intro -->
+<section class="about-section">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-label-col">
+        <span class="section-label">In the Academy</span>
+        <h2>Bridging Tradition<br><em>&amp; Academia</em></h2>
+      </div>
+
+      <div class="about-text-col">
+        <p class="intro-lead">
+          Lacina Coulibaly has built a distinguished academic teaching career at some of
+          the most respected universities in the United States and internationally.
+        </p>
+        <p>
+          His teaching brings the living tradition of West African dance into rigorous
+          academic contexts, honoring both the intellectual and embodied dimensions of
+          the art. He currently teaches at <strong>Yale University</strong> and serves as
+          associate artistic director at <strong>Yale Dance Lab</strong>.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Yale Choreographic Landscapes-->
+<section class="about-section">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-label-col">
+        <span class="section-label">Yale University</span>
+        <h2><em>Choreographic<br>Landscapes</em></h2>
+        <p class="about-role mt-3">
+          Navigating Space, Time, and Context to Movement Composition
+        </p>
+      </div>
+
+      <div class="about-text-col">
+        <p class="intro-lead">
+          An in-depth exploration of choreography and dance composition, focusing on
+          the comprehensive approach of African art in conjunction with the science
+          of choreography.
+        </p>
+
+        <p>
+          This course aims to provide students with a profound comprehension of the
+          historical and cultural background of African dance, the principles of
+          choreography, and its influence on various aspects of society, including
+          dance, politics, social unity, and cultural consciousness.
+        </p>
+
+        <p>
+          Through diverse exercises and projects, students will develop a deeper
+          understanding of dance composition and its relationship to different contexts.
+          Students will have the chance to choreograph drawing from and in relation to
+          gallery exhibition, written texts, and specific cultural and performance
+          histories as a framework to generate movements and embody their observations,
+          absorptions, and real-time experiences in the performing arts.
+        </p>
+
+        <blockquote class="about-quote">
+          "Prior dance experience is not mandatory, all that is required is a
+          willingness to learn and evolve through motion."
+        </blockquote>
+        <!-- Course video -->
+        <div class="about-media-block">
+          <video controls class="about-media-img">
+            <source src="{{ url_for('static', filename='assets/yaledance.mp4') }}"
+                    type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- OTHER INSTITUTIONS -->
+<section class="about-section">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-label-col">
+        <span class="section-label">Other Institutions</span>
+        <h2>Where He<br><em>Has Taught</em></h2>
+      </div>
+
+      <div class="about-text-col">
+        <h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:400;color:var(--off-white);margin-bottom:4px;">Barnard College</h3>
+        <p style="font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;">New York, NY</p>
+        <p>Teaching and directing dance projects, integrating traditional African movement vocabulary into contemporary academic dance programs.</p>
+
+        <h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:400;color:var(--off-white);margin-bottom:4px;margin-top:28px;">Sarah Lawrence College</h3>
+        <p style="font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;">Bronxville, NY</p>
+        <p>Bringing West African dance traditions into dialogue with contemporary movement practices.</p>
+
+        <h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:400;color:var(--off-white);margin-bottom:4px;margin-top:28px;">Brown University</h3>
+        <p style="font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;">Providence, RI</p>
+        <p>Residencies and guest teaching, contributing to interdisciplinary programs connecting dance, culture, and African studies.</p>
+
+        <h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:400;color:var(--off-white);margin-bottom:4px;margin-top:28px;">New School</h3>
+        <p style="font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;">New York, NY</p>
+        <p>Teaching the Sigi-Ni analytical approach to a diverse student body at the intersection of arts, design, and social research.</p>
+
+        <h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:400;color:var(--off-white);margin-bottom:4px;margin-top:28px;">CDC la Termitière</h3>
+        <p style="font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;">Ouagadougou, Burkina Faso</p>
+        <p>Teaching and directing at one of West Africa's most important centers for contemporary dance research and creation.</p>
+
+        <h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:400;color:var(--off-white);margin-bottom:4px;margin-top:28px;">Florida University</h3>
+        <p style="font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;">Florida, USA</p>
+        <p>Guest teaching and directing dance projects, expanding the reach of West African dance education across American university campuses.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

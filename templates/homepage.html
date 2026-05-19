@@ -1,0 +1,223 @@
+{% extends 'base.html' %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<!--Hero Section-->
+<section id="hero" aria-label="Hero banner">
+
+  <div class="hero-bg">
+    <img
+      src="{{ url_for('static', filename='assets/background_pic.png') }}"
+      alt=""
+      aria-hidden="true"
+    />
+  </div>
+
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <div class="hero-content text-center">
+    <span class="hero-tag">Dancer - Choreographer - Artist</span>
+    <h1 class="hero-name">
+      <em>Lacina</em> Coulibaly
+    </h1>
+    <p class="hero-tagline">
+      "Movement is the language the body speaks before words are born."
+    </p>
+    <a href="#intro" class="btn-primary">
+      <span>Discover Lacina Coulibaly</span>
+    </a>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+
+</section>
+
+
+<!-- Introduction Section -->
+<section id="intro" aria-labelledby="intro-heading">
+  <div class="container">
+    <div class="intro-grid">
+
+      <div class="intro-left">
+        <span class="section-label">Lacina Coulibaly</span>
+        <h2 id="intro-heading">
+          Between earth<br>and <em>movement</em>
+        </h2>
+      </div>
+
+      <div class="intro-right">
+        <p class="intro-lead">
+          Rooted in the living traditions of West African dance and nourished by years
+          of international collaboration, Lacina Coulibaly has devoted his life to the
+          art of movement, its power to heal, connect, and transcend. As a dancer,
+          choreographer, and teacher, he weaves ancestral vocabulary with contemporary
+          expression, crafting performances that speak to both the body and the spirit.
+          His work is a dialogue between memory and the present moment, between the
+          stage and the community.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!--Featured Cards-->
+<section id="featured" aria-labelledby="featured-heading">
+  <div class="container">
+
+    <div class="section-header">
+      <p class="section-label">Explore</p>
+      <h2 id="featured-heading">The World of Lacina Coulibaly</h2>
+    </div>
+
+    <div class="cards-grid">
+
+      <article class="card">
+        <span class="card-number">01</span>
+        <h3>Artist Statement</h3>
+        <p>The philosophy and vision that drive every step, every gesture, every creation.</p>
+        <a href="{{ url_for('about') }}#statement" class="card-link">Read More -></a>
+      </article>
+
+      <article class="card">
+        <span class="card-number">02</span>
+        <h3>Productions</h3>
+        <p>A body of work spanning stages across continents - choreographies born from tradition and imagination.</p>
+        <a href="{{ url_for('productions') }}" class="card-link">Explore -></a>
+      </article>
+
+      <article class="card">
+        <span class="card-number">03</span>
+        <h3>Collaborations</h3>
+        <p>Works performed alongside extraordinary choreographers and companies around the world.</p>
+        <a href="{{ url_for('productions') }}#collaborations" class="card-link">Discover -></a>
+      </article>
+
+      <article class="card">
+        <span class="card-number">04</span>
+        <h3>Sigi-Ni</h3>
+        <p>A space for artistic exchange, teaching, and the transmission of living cultural heritage.</p>
+        <a href="{{ url_for('sigi_ni') }}" class="card-link">Learn More -></a>
+      </article>
+
+      <article class="card">
+        <span class="card-number">05</span>
+        <h3>Contact</h3>
+        <p>For bookings, collaborations, residencies, or simply to say hello -> reach out.</p>
+        <a href="#contact" class="card-link">Get in Touch -></a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="gallery" aria-labelledby="gallery-heading">
+  <div class="container">
+
+    <div class="section-header">
+      <p class="section-label">In the Studio &amp; On Stage</p>
+      <h2 id="gallery-heading">The Art in Motion</h2>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item gallery-item--large">
+        <img src="{{ url_for('static', filename='assets/Lacina_Coulibaly_Baranova-2463.jpeg') }}" alt="Lacina Coulibaly" />
+      </div>
+
+      <div class="gallery-item gallery-item--large">
+        <img src="{{ url_for('static', filename='assets/lacina4.jpeg') }}" alt="Lacina Coulibaly" />
+      </div>
+
+      <div class="gallery-item">
+        <img src="{{ url_for('static', filename='assets/lacina1.jpeg') }}" alt="Lacina Coulibaly" />
+      </div>
+
+      <div class="gallery-item">
+        <img src="{{ url_for('static', filename='assets/lacina2.jpeg') }}" alt="Lacina Coulibaly" />
+      </div>
+
+      <div class="gallery-item">
+        <img src="{{ url_for('static', filename='assets/lacina3.jpeg') }}" alt="Lacina Coulibaly" />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!--Contact Section-->
+<section id="contact" aria-labelledby="contact-heading">
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="contact-left">
+        <span class="section-label">Connect</span>
+        <h2 id="contact-heading">Let's create<br><em>something together</em></h2>
+        <p>Whether you're an artist seeking collaboration, an institution looking to book
+           a performance, or simply someone moved by the art of dance, we'd love to
+           hear from you.</p>
+
+        <div class="social-links">
+          <a href="https://www.instagram.com/lacinacoulby/" class="social-btn"
+             target="_blank" rel="noopener noreferrer" aria-label="Visit Instagram">
+            <img src="{{ url_for('static', filename='assets/instagram.png') }}" alt="Instagram" />
+            Instagram
+          </a>
+          <a href="https://www.facebook.com/lacinac" class="social-btn"
+             target="_blank" rel="noopener noreferrer" aria-label="Visit Facebook">
+            <img src="{{ url_for('static', filename='assets/facebook.avif') }}" alt="Facebook" />
+            Facebook
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" required
+                     placeholder="Sarah Johnson" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required
+                     placeholder="sarah@example.com" autocomplete="email" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="reason">Reason for Contact</label>
+            <select id="reason" name="reason">
+              <option value="" disabled selected>Select a reason…</option>
+              <option value="booking">Book a Performance</option>
+              <option value="collaboration">Artistic Collaboration</option>
+              <option value="workshop">Workshop / Residency</option>
+              <option value="media">Press / Media</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" required
+                      placeholder="Tell us about your project, inquiry, or idea…"></textarea>
+          </div>
+          <button type="submit" class="btn-primary"><span>Send Message</span></button>
+        </form>
+
+        <div class="form-success" id="formSuccess" role="alert"
+             aria-live="polite" style="display:none;">
+          <p>Thank you. Your message has been received, we'll be in touch soon.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% endblock %}

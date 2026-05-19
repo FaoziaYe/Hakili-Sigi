@@ -1,0 +1,111 @@
+{% extends 'base.html' %}
+{% block title %}Workshops &amp; Masterclasses{% endblock %}
+
+{% block content %}
+
+<!-- Page Hero-->
+<section class="page-hero">
+  <div class="page-hero-overlay" aria-hidden="true"></div>
+  <div class="page-hero-content">
+    <span class="hero-tag">Teaching &amp; Pedagogy</span>
+    <h1 class="page-hero-title">Workshops &amp;<br>Masterclasses</h1>
+  </div>
+</section>
+
+
+<!-- Intro -->
+<section class="about-section">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-label-col">
+        <span class="section-label">Open to All</span>
+        <h2>Learning Through<br><em>Movement</em></h2>
+      </div>
+
+      <div class="about-text-col">
+        <p class="intro-lead">
+          Lacina Coulibaly offers workshops and masterclasses rooted in West African dance
+          traditions, open to dancers of all levels, from beginners to professionals.
+        </p>
+        <p>
+          Each session is a living experience, not just technique, but an invitation to
+          understand the body, its geometry, and its relationship to rhythm and community.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Workshop Types -->
+<section class="about-section about-section--dark">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-label-col">
+        <span class="section-label">What We Offer</span>
+        <h2>Types of<br><em>Sessions</em></h2>
+      </div>
+
+      <div class="about-text-col">
+
+        <h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:400;color:var(--off-white);margin-bottom:8px;">
+          Beginner Workshops
+        </h3>
+        <p>
+          An introduction to West African dance traditions rhythm, grounding, and
+          foundational movement vocabulary. No prior experience required.
+        </p>
+
+        <h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:400;color:var(--off-white);margin-bottom:8px;margin-top:28px;">
+          Masterclasses
+        </h3>
+        <p>
+          Intensive sessions for professional and advanced dancers exploring the Sigi-Ni
+          method, body geometry, and the analytical framework of African dance.
+        </p>
+
+        <h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:400;color:var(--off-white);margin-bottom:8px;margin-top:28px;">
+          Residencies
+        </h3>
+        <p>
+          Multi-day or multi-week residencies for dance companies, universities, and cultural
+          institutions tailored to your community's needs and goals.
+        </p>
+
+        <h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:400;color:var(--off-white);margin-bottom:8px;margin-top:28px;">
+          Private Sessions
+        </h3>
+        <p>
+          One-on-one sessions tailored to your personal artistic development ideal for
+          professional dancers, choreographers, and researchers.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--Book a Session-->
+<section class="about-section">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-label-col">
+        <span class="section-label">Get Started</span>
+        <h2>Book a<br><em>Session</em></h2>
+      </div>
+
+      <div class="about-text-col">
+        <p class="intro-lead">
+          Sessions can be tailored for your group, institution, or personal practice.
+          To book a workshop, masterclass, or residency, reach out through the contact form.
+        </p>
+        <a href="{{ url_for('homepage') }}#contact" class="btn-primary mt-3 d-inline-block">
+          <span>Contact Us</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

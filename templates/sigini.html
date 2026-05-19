@@ -1,0 +1,150 @@
+{% extends 'base.html' %}
+{% block title %}Sigi-Ni{% endblock %}
+
+{% block content %}
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="page-hero-overlay" aria-hidden="true"></div>
+  <div class="page-hero-content">
+    <span class="hero-tag">Teaching &amp; Pedagogy</span>
+    <h1 class="page-hero-title">Sigi-Ni</h1>
+  </div>
+</section>
+
+
+<!-- Intro -->
+<section class="about-section">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-label-col">
+        <span class="section-label">The Method</span>
+        <h2>A Pedagogical<br><em>Approach</em></h2>
+      </div>
+
+      <div class="about-text-col">
+        <p class="intro-lead">
+          Sigi-ni is a pedagogical approach that involves observing and analyzing
+          the body to compose harmoniously with it and everything around it.
+        </p>
+        <p>To achieve this, several questions arise:</p>
+        <ul style="color:var(--light-muted);font-size:0.95rem;line-height:2.2;margin-bottom:24px;padding-left:20px;">
+          <li>How is the body perceived within its various subdivisions?</li>
+          <li>How is the body reassembled to function effectively?</li>
+          <li>What role does our creativity play in the organization of inhabited movement?</li>
+        </ul>
+        <p>
+          Sigini is deeply rooted in ancestral African wisdom. It is a quest to
+          observe, analyze, and organize according to deciphered codes. This approach
+          creates added value while preserving what has always existed.
+        </p>
+        <blockquote class="about-quote">
+          "Why allow ourselves to be dominated by a constant anxiety of conquest
+          when we can evolve with the assurance of being both a guardian and a
+          product of the universe?"
+        </blockquote>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- DIVIDER -->
+<div class="section-divider" aria-hidden="true"></div>
+
+
+<!-- SIGI -->
+<section class="about-section about-section--dark">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-label-col">
+        <span class="section-label">First Principle</span>
+        <h2><em>Sigi</em></h2>
+      </div>
+
+      <div class="about-text-col">
+        <p class="intro-lead">
+          Sigi focuses on how the body is held and supported in the practice of dance.
+        </p>
+        <p>
+          It relies on the geometric structure of the body, exploring how it is deployed
+          in space and time. This enables participants to gain complete mastery over their
+          body weight, learning to carry their body in the art of dancing. This principle
+          adds depth to our bodily expression.
+        </p>
+        <div class="about-media-block">
+          <img src="{{ url_for('static', filename='assets/sigi.jpeg') }}"
+               alt="Sigi — body geometry in practice" class="about-media-img" />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- DIVIDER -->
+<div class="section-divider" aria-hidden="true"></div>
+
+
+<!-- TAAMA -->
+<section class="about-section">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-label-col">
+        <span class="section-label">Second Principle</span>
+        <h2><em>Taama</em></h2>
+      </div>
+
+      <div class="about-text-col">
+        <p class="intro-lead">
+          Taama helps us become aware of the functional structure of the body,
+          promoting fluidity in movement.
+        </p>
+        <p>
+          This principle provides direction to movement and self-orientation in
+          space for bodily expression.
+        </p>
+        <div class="about-media-block">
+          <img src="{{ url_for('static', filename='assets/taama.jpeg') }}"
+               alt="Taama — fluidity and direction in movement" class="about-media-img" />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- DIVIDER -->
+<div class="section-divider" aria-hidden="true"></div>
+
+<!-- FOLISEN -->
+<section class="about-section about-section--dark">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-label-col">
+        <span class="section-label">Third Principle</span>
+        <h2><em>Folisen</em></h2>
+      </div>
+
+      <div class="about-text-col">
+        <p class="intro-lead">
+          Folisen focuses on the harmonious, aesthetic, and symbolic organization
+          of dance, allowing the dynamic and spiritual aspects to shine through.
+        </p>
+        <p>
+          The goal is to no longer defy gravity but to harmoniously compose with
+          the body's weight, enhancing the aesthetic of dance.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
