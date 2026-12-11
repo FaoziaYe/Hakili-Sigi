@@ -1,14 +1,18 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
 from flask import Flask, render_template, request, jsonify, redirect, url_for
 import sqlite3
 from datetime import datetime
 import requests
 
 app = Flask(__name__)
-app.config['SECRET_KEY'] = 'REDACTED_SECRET_KEY'
+app.config['SECRET_KEY'] = os.getenv('SECRET_KEY')
 
 # YouTube API settings
-YOUTUBE_API_KEY    = 'KEY'
-YOUTUBE_CHANNEL_ID = 'ID'
+YOUTUBE_API_KEY = os.getenv('YOUTUBE_API_KEY', '')
+YOUTUBE_CHANNEL_ID = os.getenv('YOUTUBE_CHANNEL_ID', '')
 YOUTUBE_MAX_RESULTS = 6
 #Path to the SQLite database file
 DATABASE = 'contact.db'
@@ -93,7 +97,7 @@ def sigi_ni():
 
 @app.route('/api/youtube')
 def youtube_videos():
-    if YOUTUBE_API_KEY == 'YOUR_YOUTUBE_API_KEY_HERE':
+    if not YOUTUBE_API_KEY or not YOUTUBE_CHANNEL_ID:
         return jsonify({'videos': [], 'message': 'API key not configured'})
 
     try:
@@ -101,8 +105,8 @@ def youtube_videos():
         response = requests.get(
             'https://www.googleapis.com/youtube/v3/search',
             params={
-                'key':        REDACTED_YOUTUBE_KEY,
-                'channelId':  UCG1MkWWaRB2ub757kEToU2g,
+                'key':        YOUTUBE_API_KEY,
+                'channelId':  YOUTUBE_CHANNEL_ID,
                 'part':       'snippet',
                 'order':      'date',
                 'type':       'video',
@@ -167,8 +171,9 @@ def handle_contact():
         return jsonify({'success': False, 'error': 'Database error'}), 500
     return jsonify({'success': True})
 
-# Run with: flask run  OR  python app.py
+# Initialize the database
+init_db()
+
+# Run the application
 if __name__ == '__main__':
-    # Create the database table if it doesn't exist yet
-    init_db()
     app.run(debug=True)

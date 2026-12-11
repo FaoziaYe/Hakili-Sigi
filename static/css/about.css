@@ -1,3 +1,4 @@
+
 /* Page Hero */
 .page-hero {
   position: relative;
@@ -49,7 +50,7 @@
 }
 
 
-/*About section Layout */
+/* About Section Layout */
 .about-section {
   padding: var(--section-padding);
   background: var(--off-black);
@@ -148,7 +149,7 @@
 }
 
 
-/*Contact details*/
+/* Contact Details */
 .about-contact {
   display: flex;
   flex-direction: column;
@@ -163,6 +164,7 @@
   color: var(--muted);
   transition: color 0.3s;
   letter-spacing: 0.05em;
+  overflow-wrap: anywhere;
 }
 
 .about-contact-link:hover {
@@ -170,7 +172,7 @@
 }
 
 
-/* Section Divider*/
+/* Section Divider */
 .section-divider {
   height: 1px;
   background: linear-gradient(
@@ -181,6 +183,9 @@
   );
   margin: 0 40px;
 }
+
+
+/* Media Blocks */
 .about-media-block {
   margin: 32px 0;
   width: 100%;
@@ -245,42 +250,9 @@
 }
 
 
-/* Responsive */
-@media (max-width: 1024px) {
-  .about-grid {
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
+/* Productions Pages */
 
-  .about-label-col {
-    position: static;
-  }
-}
-
-@media (max-width: 768px) {
-  .page-hero {
-    height: 30vh;
-    min-height: 200px;
-  }
-
-  .about-quote {
-    font-size: 1.1rem;
-    padding: 16px 20px;
-  }
-
-  .section-divider {
-    margin: 0 24px;
-  }
-
-  .about-media-placeholder {
-    min-height: 180px;
-    padding: 32px 16px;
-  }
-}
-
-/* Productions Pages*/
-
-/* Section intro block */
+/* Section Intro Block */
 .section-intro {
   max-width: 700px;
   margin-bottom: 20px;
@@ -293,7 +265,8 @@
   line-height: 1.8;
 }
 
-/* Decorative divider between Personal Choreography and Collaborations */
+
+/* Decorative Divider */
 .productions-divider {
   padding: 60px 0;
   background: var(--off-black);
@@ -326,7 +299,8 @@
   letter-spacing: 0.05em;
 }
 
-/* Dancer role badge */
+
+/* Dancer Role Badge */
 .collab-role-badge {
   font-size: 0.62rem;
   letter-spacing: 0.18em;
@@ -341,7 +315,8 @@
   color: var(--accent);
 }
 
-/* Sen Koro La photo grid */
+
+/* Sen Koro La Photo Grid */
 .sen-koro-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -356,14 +331,262 @@
   display: block;
 }
 
-/* Last two images centered on second row */
+/* Last two images */
 .sen-koro-grid img:nth-child(4),
 .sen-koro-grid img:nth-child(5) {
   grid-column: auto;
 }
 
+
+/* =========================================
+   LIGHT MODE
+   ========================================= */
+
+/* Page Hero */
+html[data-theme="light"] .page-hero {
+  background: #e8e1d6;
+}
+
+html[data-theme="light"] .page-hero-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(121, 91, 41, 0.08) 0%,
+    transparent 60%
+  );
+}
+
+html[data-theme="light"] .page-hero-title {
+  color: #211c17;
+  font-weight: 400;
+}
+
+
+/* Section Backgrounds */
+html[data-theme="light"] .about-section {
+  background: #faf7f2;
+}
+
+html[data-theme="light"] .about-section--dark {
+  background: #f0ebe3;
+}
+
+
+/* Headings and Labels */
+html[data-theme="light"] .about-label-col h2 {
+  color: #211c17;
+  font-weight: 400;
+}
+
+html[data-theme="light"] .about-label-col h2 em {
+  color: #795b29;
+}
+
+html[data-theme="light"] .about-role {
+  color: #655c52;
+  font-weight: 500;
+}
+
+
+/* Body Text */
+html[data-theme="light"] .about-text-col p {
+  color: #4f463d;
+  font-weight: 400;
+}
+
+html[data-theme="light"] .about-text-col .intro-lead {
+  color: #211c17;
+  font-weight: 500;
+}
+
+html[data-theme="light"] .about-text-col strong {
+  color: #211c17;
+  font-weight: 600;
+}
+
+html[data-theme="light"] .about-text-col em {
+  color: #4f463d;
+}
+
+
+/* Quote Block */
+html[data-theme="light"] .about-quote {
+  background: #eee6d9;
+  border-left-color: #795b29;
+  color: #211c17;
+  font-weight: 400;
+}
+
+html[data-theme="light"] .about-quote cite {
+  color: #795b29;
+  font-weight: 500;
+}
+
+
+/* Contact Details */
+html[data-theme="light"] .about-contact {
+  border-top-color: #c5b9a8;
+}
+
+html[data-theme="light"] .about-contact-link {
+  color: #4f463d;
+  font-weight: 400;
+}
+
+html[data-theme="light"] .about-contact-link:hover {
+  color: #795b29;
+}
+
+
+/* Section Divider */
+html[data-theme="light"] .section-divider {
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(121, 91, 41, 0.4),
+    transparent
+  );
+}
+
+
+/* Media Placeholders */
+html[data-theme="light"] .about-media-placeholder {
+  background: #eee8df;
+  border-color: #a99a83;
+}
+
+html[data-theme="light"] .about-media-placeholder span {
+  color: #4f463d;
+}
+
+html[data-theme="light"] .about-media-placeholder small {
+  color: #795b29;
+  font-weight: 500;
+}
+
+
+/* Productions Pages */
+html[data-theme="light"] .section-intro-text {
+  color: #4f463d;
+  font-weight: 400;
+}
+
+html[data-theme="light"] .productions-divider {
+  background: #faf7f2;
+}
+
+html[data-theme="light"] .productions-divider-label {
+  color: #795b29;
+  font-weight: 400;
+}
+
+html[data-theme="light"] .productions-divider-line {
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(121, 91, 41, 0.4),
+    transparent
+  );
+}
+
+html[data-theme="light"] .collab-role-badge--dancer {
+  background: #eee6d9;
+  border-color: #795b29;
+  color: #795b29;
+  font-weight: 500;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-label-col {
+    position: static;
+  }
+}
+
+
+/* Mobile Devices */
 @media (max-width: 768px) {
+  .page-hero {
+    height: 30vh;
+    min-height: 200px;
+  }
+
+  .page-hero-content {
+    padding: 0 20px;
+    width: 100%;
+  }
+
+  .page-hero-title {
+    font-size: clamp(2.2rem, 8vw, 4rem);
+    overflow-wrap: anywhere;
+  }
+
+  .about-grid {
+    gap: 30px;
+  }
+
+  .about-quote {
+    font-size: 1.1rem;
+    padding: 16px 20px;
+  }
+
+  .section-divider {
+    margin: 0 24px;
+  }
+
+  .about-media-placeholder {
+    min-height: 180px;
+    padding: 32px 16px;
+  }
+
+  .productions-divider-inner {
+    gap: 12px;
+  }
+
+  .productions-divider-label {
+    white-space: normal;
+    text-align: center;
+    font-size: clamp(1.5rem, 5vw, 2rem);
+  }
+
   .sen-koro-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* Small Phones */
+@media (max-width: 480px) {
+  .page-hero-title {
+    font-size: clamp(2rem, 9vw, 3rem);
+  }
+
+  .about-text-col p {
+    font-size: 0.95rem;
+  }
+
+  .about-text-col .intro-lead {
+    font-size: 1.2rem;
+  }
+
+  .about-label-col h2 {
+    font-size: 2rem;
+  }
+
+  .about-role {
+    font-size: 0.65rem;
+  }
+
+  .productions-divider {
+    padding: 40px 0;
   }
 }

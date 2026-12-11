@@ -10,39 +10,32 @@
 
 // Mobile menu toggle
 (function initMobileMenu() {
-  const navToggle  = document.getElementById('navToggle');
-  const mobileMenu = document.getElementById('mobileMenu');
-  if (!navToggle || !mobileMenu) return;
 
-  navToggle.addEventListener('click', () => {
-    const isOpen = mobileMenu.classList.toggle('open');
-    navToggle.classList.toggle('open', isOpen);
-    navToggle.setAttribute('aria-expanded', String(isOpen));
-    navToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
-    document.body.style.overflow = isOpen ? 'hidden' : '';
-  });
+    const mobileMenu = document.getElementById('navbarNav');
 
-  mobileMenu.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      mobileMenu.classList.remove('open');
-      navToggle.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', 'false');
-      document.body.style.overflow = '';
+    if (!mobileMenu) return;
+
+    mobileMenu.querySelectorAll(
+        'a.nav-link:not(.dropdown-toggle), a.dropdown-item'
+    ).forEach(link => {
+
+        link.addEventListener('click', () => {
+
+            if (window.innerWidth < 1200) {
+
+                const collapse = bootstrap.Collapse.getInstance(mobileMenu);
+
+                if (collapse) {
+                    collapse.hide();
+                }
+
+            }
+
+        });
+
     });
-  });
 
-  document.addEventListener('click', (e) => {
-    if (mobileMenu.classList.contains('open') &&
-        !mobileMenu.contains(e.target) &&
-        !navToggle.contains(e.target)) {
-      mobileMenu.classList.remove('open');
-      navToggle.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', 'false');
-      document.body.style.overflow = '';
-    }
-  });
 })();
-
 
 // Language switcher using Google Translate widget
 (function initLanguageSwitcher() {
@@ -248,3 +241,118 @@ document.querySelectorAll('.gallery-item--video').forEach(item => {
     if (videoId) openLightbox(videoId);
   });
 });
+
+// Active navigation indicator
+(function initActiveNavigation() {
+
+    const navbar = document.getElementById('navbar');
+
+    if (!navbar) return;
+
+    function updateActiveNavigation() {
+
+        const currentPath = window.location.pathname;
+        const currentHash = window.location.hash;
+
+        const links = navbar.querySelectorAll(
+            '.nav-link, .dropdown-item'
+        );
+
+        links.forEach(link => {
+            link.classList.remove('active');
+            link.removeAttribute('aria-current');
+        });
+
+        links.forEach(link => {
+
+            if (link.classList.contains('dropdown-toggle')) return;
+
+            const url = new URL(link.href, window.location.origin);
+
+            const isActive =
+                url.pathname === currentPath &&
+                url.hash === currentHash;
+
+            if (isActive) {
+
+                link.classList.add('active');
+                link.setAttribute('aria-current', 'page');
+
+                const parent = link.closest('.dropdown');
+
+                if (parent) {
+                    parent.querySelector('.dropdown-toggle')
+                        ?.classList.add('active');
+                }
+
+            }
+
+        });
+
+        // Highlight parent menus when no section is selected
+        if (!navbar.querySelector('.nav-link.active')) {
+
+            navbar.querySelectorAll('.dropdown-item').forEach(link => {
+
+                const url = new URL(link.href);
+
+                if (url.pathname === currentPath) {
+
+                    link.closest('.dropdown')
+                        ?.querySelector('.dropdown-toggle')
+                        ?.classList.add('active');
+
+                }
+
+            });
+
+        }
+
+    }
+
+    updateActiveNavigation();
+
+    window.addEventListener(
+        'hashchange', updateActiveNavigation
+    );
+
+})();
+
+// Dark / Light Mode
+(function initThemeToggle() {
+
+    const themeToggle = document.getElementById('themeToggle');
+    const root = document.documentElement;
+
+    if (!themeToggle) return;
+
+    function setTheme(theme) {
+
+        root.dataset.theme = theme;
+
+        themeToggle.setAttribute(
+            'aria-label',
+            theme === 'dark'
+                ? 'Switch to light mode'
+                : 'Switch to dark mode'
+        );
+
+        try {
+            localStorage.setItem('preferredTheme', theme);
+        } catch (e) {}
+
+    }
+
+    setTheme(root.dataset.theme || 'dark');
+
+    themeToggle.addEventListener('click', () => {
+
+        const currentTheme = root.dataset.theme;
+
+        setTheme(
+            currentTheme === 'dark' ? 'light' : 'dark'
+        );
+
+    });
+
+})();
