@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="./static/assets/logo.jpeg" width="100" alt="Hakili'Sigi Logo"/>
@@ -33,20 +32,19 @@ The project was independently designed and developed by Faozia Coulibaly.
 
 ## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23B87D91" width="24"/> Key Features
 
-| Feature | Description |
-|---|---|
-| Artist Portfolio | Professional biography and artistic statement |
-| Productions | Choreographic works and international collaborations |
-| Teaching & Pedagogy | Workshops, masterclasses, academic teaching, and the Sigi-Ni method |
-| Responsive Design | Layout adapted to desktop, tablet, and mobile devices |
-| Dark & Light Modes | Theme switching with persistent user preferences |
-| Bilingual Support | English and French through Google Translate |
-| Dynamic Navigation | Dropdown menus and active-page indicators |
-| YouTube Integration | Dynamic video retrieval using the YouTube Data API |
-| Contact Form | Visitor inquiries with backend validation |
-| Database Integration | SQLite storage for contact submissions |
-| Social Media | Integration with Instagram and Facebook |
-| Secure Configuration | Environment variables for application credentials |
+| Feature              | Description                                                         |
+| -------------------- | ------------------------------------------------------------------- |
+| Artist Portfolio     | Professional biography and artistic statement                       |
+| Productions          | Choreographic works and international collaborations                |
+| Teaching & Pedagogy  | Workshops, masterclasses, academic teaching, and the Sigi-Ni method |
+| Responsive Design    | Layout adapted to desktop, tablet, and mobile devices               |
+| Dark & Light Modes   | Theme switching with persistent user preferences                    |
+| Bilingual Support    | English and French through Google Translate                         |
+| Dynamic Navigation   | Dropdown menus and active-page indicators                           |
+| YouTube Integration  | Dynamic video retrieval using the YouTube Data API                  |
+| Direct Contact       | Clickable email address and social media links                      |
+| Social Media         | Integration with Instagram and Facebook                             |
+| Secure Configuration | Environment variables for application credentials                   |
 
 ---
 
@@ -77,8 +75,8 @@ The project was independently designed and developed by Faozia Coulibaly.
 <img src="./screenshots/workshops.webp" width="100%" alt="Workshops Page"/>
 </td>
 <td width="50%" align="center">
-<b>Contact Form</b><br/><br/>
-<img src="./screenshots/contact.webp" width="100%" alt="Contact Form"/>
+<b>Contact</b><br/><br/>
+<img src="./screenshots/contact.webp" width="100%" alt="Contact"/>
 </td>
 </tr>
 </table>
@@ -120,38 +118,52 @@ The project was independently designed and developed by Faozia Coulibaly.
 ## <img src="https://api.iconify.design/lucide/layers.svg?color=%23B87D91" width="24"/> Application Architecture
 
 ```mermaid
+
 flowchart TD
+
     A["Visitor / Web Browser"] --> B["HTML · CSS · JavaScript"]
+
     B --> C["Flask Application"]
+
     C --> D["Jinja2 Templates"]
-    C --> E["SQLite Database"]
+
+    B --> E["Email application (mailto)"]
+
     C --> F["YouTube Data API"]
+
     B --> G["Google Translate"]
 
     style A fill:#EAC8D3,color:#754458,stroke:#B87D91
+
     style B fill:#FAF7F2,color:#754458,stroke:#B87D91
+
     style C fill:#B87D91,color:#ffffff,stroke:#754458
+
     style D fill:#FAF7F2,color:#754458,stroke:#B87D91
+
     style E fill:#EAC8D3,color:#754458,stroke:#B87D91
+
     style F fill:#EAC8D3,color:#754458,stroke:#B87D91
+
     style G fill:#EAC8D3,color:#754458,stroke:#B87D91
+
 ```
 
 ---
 
 ## <img src="https://api.iconify.design/lucide/map.svg?color=%23B87D91" width="24"/> Application Routes
 
-| Route | Description |
-|---|---|
-| `/` | Homepage |
-| `/about` | Artist statement and biography |
-| `/productions` | Productions and collaborations |
-| `/collaborations` | Redirect to productions |
-| `/teaching/workshops` | Workshops and masterclasses |
-| `/teaching/academic` | Academic teaching |
-| `/teaching/sigi-ni` | Sigi-Ni method |
-| `/api/youtube` | YouTube video retrieval |
-| `/contact` | Contact form submission endpoint (POST) |
+| Route                 | Description                            |
+| --------------------- | -------------------------------------- |
+| `/`                   | Homepage                               |
+| `/about`              | Artist statement and biography         |
+| `/productions`        | Productions and collaborations         |
+| `/collaborations`     | Redirect to productions                |
+| `/teaching/workshops` | Workshops and masterclasses            |
+| `/teaching/academic`  | Academic teaching                      |
+| `/teaching/sigi-ni`   | Sigi-Ni method                         |
+| `/api/youtube`        | YouTube video retrieval                |
+| `/contact`            | Direct contact section on the homepage |
 
 ---
 
@@ -201,15 +213,15 @@ The application uses SQLite to store contact form submissions.
 
 ### Contact Submissions Table
 
-| Field | Data Type | Description |
-|---|---|---|
-| id | INTEGER | Primary key |
-| name | TEXT | Visitor name |
-| email | TEXT | Visitor email address |
-| reason | TEXT | Reason for contacting |
-| message | TEXT | Submitted message |
-| submitted_at | TEXT | Submission timestamp |
-| is_read | INTEGER | Message read status |
+| Field        | Data Type | Description           |
+| ------------ | --------- | --------------------- |
+| id           | INTEGER   | Primary key           |
+| name         | TEXT      | Visitor name          |
+| email        | TEXT      | Visitor email address |
+| reason       | TEXT      | Reason for contacting |
+| message      | TEXT      | Submitted message     |
+| submitted_at | TEXT      | Submission timestamp  |
+| is_read      | INTEGER   | Message read status   |
 
 The database is automatically initialized when the application starts.
 
@@ -306,20 +318,13 @@ The current configuration is intended for local development. Additional security
 
 As the independent developer of this project, I was responsible for:
 
-- Full-stack application development.
-- UI/UX design and visual identity implementation.
-- Responsive website layouts.
-- Flask backend development and routing.
-- SQLite database design and integration.
-- Contact form development.
-- YouTube API integration.
-- English and French language support.
-- Dark and light theme implementation.
-- Responsive dropdown navigation.
-- Active-page navigation indicators.
-- Environment variable configuration.
-- Git version control and repository maintenance.
-- Website testing and troubleshooting.
+- Environment-based credential configuration.
+- Exclusion of private environment files.
+- Exclusion of contact databases from version control.
+- Direct email contact without server-side storage of visitor messages.
+- YouTube API errors logged without including credential-bearing request URLs.
+- API request timeout and error handling.
+- Removal of identified sensitive files and credentials from the transferred Git history.
 
 ---
 
@@ -370,6 +375,6 @@ Permission is required before reproducing or redistributing protected artistic c
 
 Developed by [Faozia Coulibaly](https://github.com/FaoziaYe)
 
-*Where technology meets artistic expression.*
+_Where technology meets artistic expression._
 
 </div>

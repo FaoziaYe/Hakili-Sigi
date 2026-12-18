@@ -127,23 +127,23 @@
     <div class="gallery-grid">
 
       <div class="gallery-item gallery-item--large">
-        <img src="{{ url_for('static', filename='assets/Lacina_Coulibaly_Baranova-2463.jpeg') }}" alt="Lacina Coulibaly" />
+        <img src="{{ url_for('static', filename='assets/Lacina_Coulibaly_Baranova-2463.webp') }}" alt="Lacina Coulibaly" />
       </div>
 
       <div class="gallery-item gallery-item--large">
-        <img src="{{ url_for('static', filename='assets/lacina4.jpeg') }}" alt="Lacina Coulibaly" />
+        <img src="{{ url_for('static', filename='assets/lacina4.webp') }}" alt="Lacina Coulibaly" />
       </div>
 
       <div class="gallery-item">
-        <img src="{{ url_for('static', filename='assets/lacina1.jpeg') }}" alt="Lacina Coulibaly" />
+        <img src="{{ url_for('static', filename='assets/lacina1.webp') }}" alt="Lacina Coulibaly" />
       </div>
 
       <div class="gallery-item">
-        <img src="{{ url_for('static', filename='assets/lacina2.jpeg') }}" alt="Lacina Coulibaly" />
+        <img src="{{ url_for('static', filename='assets/lacina2.webp') }}" alt="Lacina Coulibaly" />
       </div>
 
       <div class="gallery-item">
-        <img src="{{ url_for('static', filename='assets/lacina3.jpeg') }}" alt="Lacina Coulibaly" />
+        <img src="{{ url_for('static', filename='assets/lacina3.webp') }}" alt="Lacina Coulibaly" />
       </div>
 
     </div>
@@ -158,62 +158,63 @@
 
       <div class="contact-left">
         <span class="section-label">Connect</span>
-        <h2 id="contact-heading">Let's create<br><em>something together</em></h2>
-        <p>Whether you're an artist seeking collaboration, an institution looking to book
-           a performance, or simply someone moved by the art of dance, we'd love to
-           hear from you.</p>
+
+        <h2 id="contact-heading">
+          Let's create<br><em>something together</em>
+        </h2>
+
+        <p>
+          Whether you're an artist seeking collaboration,
+          an institution looking to book a performance,
+          or simply someone moved by the art of dance,
+          we'd love to hear from you.
+        </p>
 
         <div class="social-links">
-          <a href="https://www.instagram.com/lacinacoulby/" class="social-btn"
-             target="_blank" rel="noopener noreferrer" aria-label="Visit Instagram">
-            <img src="{{ url_for('static', filename='assets/instagram.png') }}" alt="Instagram" />
+          <a href="https://www.instagram.com/lacinacoulby/"
+             class="social-btn"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Visit Instagram">
+            <img src="{{ url_for('static', filename='assets/instagram.png') }}"
+                 alt="" />
             Instagram
           </a>
-          <a href="https://www.facebook.com/lacinac" class="social-btn"
-             target="_blank" rel="noopener noreferrer" aria-label="Visit Facebook">
-            <img src="{{ url_for('static', filename='assets/facebook.avif') }}" alt="Facebook" />
+
+          <a href="https://www.facebook.com/lacinac"
+             class="social-btn"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Visit Facebook">
+            <img src="{{ url_for('static', filename='assets/facebook.avif') }}"
+                 alt="" />
             Facebook
           </a>
         </div>
       </div>
 
-      <div>
-        <form class="contact-form" id="contactForm" novalidate>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">Your Name</label>
-              <input type="text" id="name" name="name" required
-                     placeholder="Sarah Johnson" autocomplete="name" />
-            </div>
-            <div class="form-group">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" name="email" required
-                     placeholder="sarah@example.com" autocomplete="email" />
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="reason">Reason for Contact</label>
-            <select id="reason" name="reason">
-              <option value="" disabled selected>Select a reason…</option>
-              <option value="booking">Book a Performance</option>
-              <option value="collaboration">Artistic Collaboration</option>
-              <option value="workshop">Workshop / Residency</option>
-              <option value="media">Press / Media</option>
-              <option value="other">Other</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="message">Your Message</label>
-            <textarea id="message" name="message" required
-                      placeholder="Tell us about your project, inquiry, or idea…"></textarea>
-          </div>
-          <button type="submit" class="btn-primary"><span>Send Message</span></button>
-        </form>
+      <div class="contact-details">
 
-        <div class="form-success" id="formSuccess" role="alert"
-             aria-live="polite" style="display:none;">
-          <p>Thank you. Your message has been received, we'll be in touch soon.</p>
+        <span class="section-label">Get in Touch</span>
+
+        <h3>Professional Inquiries</h3>
+
+        <p>
+          For performances, artistic collaborations,
+          workshops, residencies, and media inquiries,
+          please reach out directly.
+        </p>
+
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <h4>Email</h4>
+            <a href="mailto:hakilisigi@gmail.com"
+              class="about-contact-link">
+              hakilisigi@gmail.com
+            </a>
+          </div>
         </div>
+
       </div>
 
     </div>
