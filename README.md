@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img src="./static/assets/logo.jpeg" width="100" alt="Hakili'Sigi Logo"/>
+<img src="./public/static/assets/logo.webp" width="100" alt="Hakili'Sigi Logo"/>
 
 # Hakili'Sigi
 
@@ -10,9 +11,9 @@ A professional bilingual artist portfolio website designed and developed for Lac
 
 ![Python](https://img.shields.io/badge/Python-754458?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-B87D91?style=for-the-badge&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-EAC8D3?style=for-the-badge&logo=sqlite&logoColor=754458)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-B87D91?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-EAC8D3?style=for-the-badge&logo=javascript&logoColor=754458)
+![WebP](https://img.shields.io/badge/WebP-EAC8D3?style=for-the-badge&logoColor=754458)
 
 <img src="./screenshots/homepage-dark.webp" width="95%" alt="Hakili'Sigi Homepage"/>
 
@@ -22,7 +23,7 @@ A professional bilingual artist portfolio website designed and developed for Lac
 
 ## <img src="https://api.iconify.design/lucide/flower-2.svg?color=%23B87D91" width="24"/> About the Project
 
-Hakili'Sigi is a full-stack artist portfolio website created to showcase the artistic journey, choreographic productions, international collaborations, and educational initiatives of Lacina Coulibaly.
+Hakili'Sigi is an artist portfolio website created to showcase the artistic journey, choreographic productions, international collaborations, and educational initiatives of Lacina Coulibaly.
 
 The platform combines an elegant visual identity with responsive web design and backend functionality, providing visitors with an immersive experience centered on contemporary dance and African cultural heritage.
 
@@ -32,19 +33,20 @@ The project was independently designed and developed by Faozia Coulibaly.
 
 ## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23B87D91" width="24"/> Key Features
 
-| Feature              | Description                                                         |
-| -------------------- | ------------------------------------------------------------------- |
-| Artist Portfolio     | Professional biography and artistic statement                       |
-| Productions          | Choreographic works and international collaborations                |
-| Teaching & Pedagogy  | Workshops, masterclasses, academic teaching, and the Sigi-Ni method |
-| Responsive Design    | Layout adapted to desktop, tablet, and mobile devices               |
-| Dark & Light Modes   | Theme switching with persistent user preferences                    |
-| Bilingual Support    | English and French through Google Translate                         |
-| Dynamic Navigation   | Dropdown menus and active-page indicators                           |
-| YouTube Integration  | Dynamic video retrieval using the YouTube Data API                  |
-| Direct Contact       | Clickable email address and social media links                      |
-| Social Media         | Integration with Instagram and Facebook                             |
-| Secure Configuration | Environment variables for application credentials                   |
+| Feature | Description |
+|---|---|
+| Artist Portfolio | Professional biography and artistic statement |
+| Productions | Choreographic works and international collaborations |
+| Teaching & Pedagogy | Workshops, masterclasses, academic teaching, and the Sigi-Ni method |
+| Responsive Design | Layout adapted to desktop, tablet, and mobile devices |
+| Dark & Light Modes | Theme switching with persistent user preferences |
+| Bilingual Support | English and French through Google Translate |
+| Dynamic Navigation | Dropdown menus and active-page indicators |
+| YouTube Integration | Dynamic video retrieval using the YouTube Data API |
+| Direct Email Contact | Clickable email address for direct communication |
+| Social Media | Integration with Instagram and Facebook |
+| Media Optimization | Compressed WebP photographs |
+| Secure Configuration | Environment variables for application credentials |
 
 ---
 
@@ -76,7 +78,7 @@ The project was independently designed and developed by Faozia Coulibaly.
 </td>
 <td width="50%" align="center">
 <b>Contact</b><br/><br/>
-<img src="./screenshots/contact.webp" width="100%" alt="Contact"/>
+<img src="./screenshots/contact.webp" width="100%" alt="Direct Email Contact Section"/>
 </td>
 </tr>
 </table>
@@ -95,11 +97,12 @@ The project was independently designed and developed by Faozia Coulibaly.
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-B87D91?style=flat-square&logo=bootstrap&logoColor=white)
 ![Jinja2](https://img.shields.io/badge/Jinja2-B87D91?style=flat-square&logo=jinja&logoColor=white)
 
-### Backend & Database
+### Backend
 
 ![Python](https://img.shields.io/badge/Python-754458?style=flat-square&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-754458?style=flat-square&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-754458?style=flat-square&logo=sqlite&logoColor=white)
+![Requests](https://img.shields.io/badge/Requests-754458?style=flat-square&logoColor=white)
+![Python Dotenv](https://img.shields.io/badge/Python_Dotenv-754458?style=flat-square&logoColor=white)
 
 ### APIs & Integrations
 
@@ -107,63 +110,59 @@ The project was independently designed and developed by Faozia Coulibaly.
 ![Google Translate](https://img.shields.io/badge/Google_Translate-EAC8D3?style=flat-square&logo=googletranslate&logoColor=754458)
 ![REST API](https://img.shields.io/badge/REST_API-EAC8D3?style=flat-square&logoColor=754458)
 
-### Development Tools
+### Development & Deployment
 
 ![Git](https://img.shields.io/badge/Git-B87D91?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-B87D91?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-B87D91?style=flat-square&logoColor=white)
+![Pillow](https://img.shields.io/badge/Pillow-B87D91?style=flat-square&logo=python&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-754458?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
 ## <img src="https://api.iconify.design/lucide/layers.svg?color=%23B87D91" width="24"/> Application Architecture
 
 ```mermaid
-
 flowchart TD
-
     A["Visitor / Web Browser"] --> B["HTML · CSS · JavaScript"]
-
     B --> C["Flask Application"]
-
     C --> D["Jinja2 Templates"]
-
-    B --> E["Email application (mailto)"]
-
-    C --> F["YouTube Data API"]
-
+    C --> E["YouTube Data API"]
+    F["Private Environment Variables"] --> C
     B --> G["Google Translate"]
+    B --> H["Direct Email Contact"]
+    I["Static Media and Assets"] --> B
 
     style A fill:#EAC8D3,color:#754458,stroke:#B87D91
-
     style B fill:#FAF7F2,color:#754458,stroke:#B87D91
-
     style C fill:#B87D91,color:#ffffff,stroke:#754458
-
     style D fill:#FAF7F2,color:#754458,stroke:#B87D91
-
     style E fill:#EAC8D3,color:#754458,stroke:#B87D91
-
     style F fill:#EAC8D3,color:#754458,stroke:#B87D91
-
     style G fill:#EAC8D3,color:#754458,stroke:#B87D91
-
+    style H fill:#FAF7F2,color:#754458,stroke:#B87D91
+    style I fill:#FAF7F2,color:#754458,stroke:#B87D91
 ```
+
+The application uses Flask for server-side routing and dynamic video retrieval. Static assets are organized within the public directory to support CDN-based delivery.
+
+The website does not require a persistent database.
 
 ---
 
 ## <img src="https://api.iconify.design/lucide/map.svg?color=%23B87D91" width="24"/> Application Routes
 
-| Route                 | Description                            |
-| --------------------- | -------------------------------------- |
-| `/`                   | Homepage                               |
-| `/about`              | Artist statement and biography         |
-| `/productions`        | Productions and collaborations         |
-| `/collaborations`     | Redirect to productions                |
-| `/teaching/workshops` | Workshops and masterclasses            |
-| `/teaching/academic`  | Academic teaching                      |
-| `/teaching/sigi-ni`   | Sigi-Ni method                         |
-| `/api/youtube`        | YouTube video retrieval                |
-| `/contact`            | Direct contact section on the homepage |
+| Route | Description |
+|---|---|
+| `/` | Homepage |
+| `/about` | Artist statement and biography |
+| `/productions` | Productions and collaborations |
+| `/collaborations` | Redirect to productions |
+| `/teaching/workshops` | Workshops and masterclasses |
+| `/teaching/academic` | Academic teaching |
+| `/teaching/sigi-ni` | Sigi-Ni method |
+| `/api/youtube` | YouTube video retrieval |
+| `/#contact` | Direct email contact section |
 
 ---
 
@@ -189,13 +188,14 @@ Hakili-Sigi/
 │   ├── academic.html
 │   └── sigini.html
 │
-├── static/
-│   ├── css/
-│   │   ├── style.css
-│   │   └── about.css
-│   ├── js/
-│   │   └── script.js
-│   └── assets/
+├── public/
+│   └── static/
+│       ├── css/
+│       │   ├── style.css
+│       │   └── about.css
+│       ├── js/
+│       │   └── script.js
+│       └── assets/
 │
 └── screenshots/
     ├── homepage-dark.webp
@@ -207,25 +207,48 @@ Hakili-Sigi/
 
 ---
 
-## <img src="https://api.iconify.design/lucide/database.svg?color=%23B87D91" width="24"/> Database Design
+## <img src="https://api.iconify.design/lucide/zap.svg?color=%23B87D91" width="24"/> Performance Optimization
 
-The application uses SQLite to store contact form submissions.
+The website uses optimized WebP photographs to reduce image transfer sizes while preserving the artistic quality of the original media.
 
-### Contact Submissions Table
+### Image Optimization Results
 
-| Field        | Data Type | Description           |
-| ------------ | --------- | --------------------- |
-| id           | INTEGER   | Primary key           |
-| name         | TEXT      | Visitor name          |
-| email        | TEXT      | Visitor email address |
-| reason       | TEXT      | Reason for contacting |
-| message      | TEXT      | Submitted message     |
-| submitted_at | TEXT      | Submission timestamp  |
-| is_read      | INTEGER   | Message read status   |
+| Metric | Result |
+|---|---:|
+| Images processed | 38 |
+| Original image size | 121.31 MiB |
+| Generated WebP image size | 8.95 MiB |
+| Potential storage savings | 112.37 MiB |
+| Image compression reduction | 92.6% |
+| Optimized versions selected | 36 |
 
-The database is automatically initialized when the application starts.
+These measurements represent the image conversion results, not the total website size or measured page loading speed.
 
-Private contact databases are excluded from version control.
+### Optimization Techniques
+
+- WebP image conversion using Python and Pillow.
+- Image compression with a quality setting of 90.
+- Maximum image dimensions of 2400 pixels.
+- Preservation of image aspect ratios.
+- Correction of image orientation using EXIF metadata.
+- Selection of optimized images when smaller than their originals.
+- Static asset organization for CDN delivery.
+
+---
+
+## <img src="https://api.iconify.design/lucide/mail.svg?color=%23B87D91" width="24"/> Contact & Communication
+
+Visitors can contact the artist directly through a clickable email address.
+
+The contact section uses a standard `mailto:` link that opens the visitor's preferred email application.
+
+This approach eliminates the need for:
+
+- Contact form submission endpoints.
+- Persistent contact databases.
+- SMTP credentials.
+- Third-party email delivery services.
+- Server-side storage of visitor inquiries.
 
 ---
 
@@ -282,7 +305,9 @@ python -c "import secrets; print(secrets.token_hex(32))"
 
 Add the generated value to your private `.env` file.
 
-YouTube credentials are required to retrieve videos dynamically.
+YouTube credentials are required for dynamic video retrieval.
+
+Never commit private credentials to version control.
 
 ### 5. Run the application
 
@@ -298,19 +323,50 @@ http://127.0.0.1:5000
 
 ---
 
+## <img src="https://api.iconify.design/lucide/cloud.svg?color=%23B87D91" width="24"/> Deployment
+
+The application is configured for deployment on Vercel using its Flask framework support.
+
+### Deployment Configuration
+
+| Setting | Configuration |
+|---|---|
+| Hosting Platform | Vercel |
+| Framework | Flask |
+| Root Directory | `./` |
+| Entry Point | `app.py` |
+| Install Command | `pip install -r requirements.txt` |
+| Static Assets | `public/static/` |
+| Database | Not required |
+
+### Production Environment Variables
+
+| Variable | Purpose |
+|---|---|
+| `YOUTUBE_API_KEY` | Server-side YouTube API authentication |
+| `YOUTUBE_CHANNEL_ID` | Artist's YouTube channel identifier |
+| `SECRET_KEY` | Flask application secret |
+
+Sensitive values must be configured privately through the hosting platform's environment variable settings.
+
+**Deployment Status:** Production deployment pending verification.
+
+---
+
 ## <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23B87D91" width="24"/> Security & Privacy
 
 Security measures implemented in this project include:
 
 - Environment-based credential configuration.
+- Server-side YouTube API authentication.
 - Exclusion of private environment files.
-- Exclusion of contact databases from version control.
-- Parameterized SQL queries.
-- Server-side validation of required contact form fields.
-- API request timeout and error handling.
+- Exclusion of legacy contact databases from version control.
+- API request timeouts and error handling.
+- Removal of contact form data collection.
 - Removal of identified sensitive files and credentials from the transferred Git history.
+- Separation of application configuration from public static assets.
 
-The current configuration is intended for local development. Additional security hardening is required before production deployment.
+Production security verification, credential rotation, and API restrictions remain important before public deployment.
 
 ---
 
@@ -318,25 +374,34 @@ The current configuration is intended for local development. Additional security
 
 As the independent developer of this project, I was responsible for:
 
-- Environment-based credential configuration.
-- Exclusion of private environment files.
-- Exclusion of contact databases from version control.
-- Direct email contact without server-side storage of visitor messages.
-- YouTube API errors logged without including credential-bearing request URLs.
-- API request timeout and error handling.
-- Removal of identified sensitive files and credentials from the transferred Git history.
+- Full-stack application development.
+- UI/UX design and visual identity implementation.
+- Responsive website layouts.
+- Flask backend development and routing.
+- YouTube Data API integration.
+- English and French language support.
+- Dark and light theme implementation.
+- Responsive dropdown navigation.
+- Active-page navigation indicators.
+- Direct email contact integration.
+- Image optimization using Python and Pillow.
+- WebP conversion and image path automation.
+- Environment variable configuration.
+- Static asset organization for deployment.
+- Git version control and repository maintenance.
+- Website testing and troubleshooting.
 
 ---
 
 ## <img src="https://api.iconify.design/lucide/lightbulb.svg?color=%23B87D91" width="24"/> Future Improvements
 
-- [ ] Automatic email notifications for contact submissions.
-- [ ] Administrative dashboard for managing inquiries.
-- [ ] Content management functionality.
-- [ ] Performance and media optimization.
+- [ ] Production deployment and verification.
+- [ ] Custom domain integration.
 - [ ] Additional accessibility improvements.
-- [ ] Production security hardening.
-- [ ] Production deployment and custom domain.
+- [ ] Further video and media optimization.
+- [ ] Search engine optimization.
+- [ ] YouTube API response caching.
+- [ ] Additional production security hardening.
 
 ---
 
@@ -375,6 +440,6 @@ Permission is required before reproducing or redistributing protected artistic c
 
 Developed by [Faozia Coulibaly](https://github.com/FaoziaYe)
 
-_Where technology meets artistic expression._
+*Where technology meets artistic expression.*
 
 </div>

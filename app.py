@@ -5,7 +5,11 @@ import requests
 
 load_dotenv()
 
-app = Flask(__name__)
+app = Flask(
+    __name__,
+    static_folder="public/static",
+    static_url_path="/static"
+)
 app.config['SECRET_KEY'] = os.getenv('SECRET_KEY')
 
 # YouTube API settings
